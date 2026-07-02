@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Razercode | Coding Agent for Enterprise</title>
+    <meta name="description" content="Razercode is a powerful coding agent built for the enterprise. Coming soon.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="background-effects">
+        <div class="glow-orb orb-1"></div>
+        <div class="glow-orb orb-2"></div>
+        <div class="glow-orb orb-3"></div>
+    </div>
+
+    <div class="grid-overlay"></div>
+
+    <nav class="navbar">
+        <div class="logo">
+            <svg class="logo-icon" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M30 25 L10 50 L30 75" stroke="currentColor" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M70 25 L90 50 L70 75" stroke="currentColor" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+                <path class="slash" d="M35 90 C 42 60, 48 40, 65 10 C 58 40, 50 60, 35 90 Z" fill="url(#neonGradient)"/>
+                <defs>
+                    <linearGradient id="neonGradient" x1="65" y1="10" x2="35" y2="90" gradientUnits="userSpaceOnUse">
+                        <stop stop-color="#4ade80" />
+                        <stop offset="1" stop-color="#22c55e" />
+                    </linearGradient>
+                </defs>
+            </svg>
+            <span class="logo-text">Razer<span class="highlight">code</span></span>
+        </div>
+        <button id="theme-toggle" class="theme-toggle" aria-label="Toggle dark/light mode">
+            <svg class="sun-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
+            <svg class="moon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+        </button>
+    </nav>
+
+    <main class="hero">
+        <div class="glass-container">
+            <div class="badge">
+                <span class="pulse-dot"></span>
+                Coming Soon
+            </div>
+            
+            <h1 class="hero-title">
+                Coding agent for <br>
+                <span class="text-gradient">enterprise.</span>
+            </h1>
+            
+            <p class="hero-subtitle">
+                Supercharge your development workflow with AI that understands your entire codebase, security policies, and business logic.
+            </p>
+
+            <div class="cta-group">
+                <a href="mailto:shardul@razercode.com" class="btn btn-primary">
+                    <span class="btn-text">Contact Us</span>
+                    <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+                </a>
+                <div class="contact-info">
+                    <span class="mono-text">shardul@razercode.com</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="floating-elements">
+            <div class="code-snippet glass-panel">
+                <pre><code><span class="keyword">import</span> { <span class="variable">Razercode</span> } <span class="keyword">from</span> <span class="string">'@enterprise/ai'</span>;
+
+<span class="keyword">const</span> <span class="variable">agent</span> = <span class="keyword">new</span> <span class="class-name">Razercode</span>({
+  <span class="property">context</span>: <span class="string">'monorepo'</span>,
+  <span class="property">security</span>: <span class="string">'strict'</span>
+});
+
+<span class="keyword">await</span> <span class="variable">agent</span>.<span class="method">buildFeature</span>();</code></pre>
+            </div>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
